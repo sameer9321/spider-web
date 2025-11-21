@@ -356,3 +356,178 @@ footer {
   .caption h2 {font-size: 24px;}
   .caption p {font-size: 14px;}
 }
+/* =======================================================
+   RESPONSIVE REFINEMENTS (FOR ALL SCREENS)
+   Add this entire section at the bottom of your CSS
+   ======================================================= */
+
+/* ---------- LARGE DESKTOPS (1440px and up) ---------- */
+@media (min-width: 1440px) {
+  .slider { height: 90vh; }
+  .slide img { object-fit: cover; }
+
+  .caption h2 { font-size: 60px; }
+  .caption p { font-size: 26px; }
+
+  .section-title { font-size: 48px; }
+
+  .products, .suits-grid, .villains-grid {
+    max-width: 1400px;
+    margin: auto;
+  }
+
+  header nav a { font-size: 20px; }
+}
+
+/* ---------- LAPTOPS (1024px - 1439px) ---------- */
+@media (max-width: 1439px) {
+  .slider { height: 75vh; }
+
+  .caption h2 { font-size: 40px; }
+  .caption p { font-size: 18px; }
+
+  .products, .suits-grid, .villains-grid {
+    padding: 20px 30px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+}
+
+/* ---------- TABLETS (768px - 1023px) ---------- */
+@media (max-width: 1023px) {
+  header {
+    padding: 15px 0;
+  }
+
+  header h2 { font-size: 26px; }
+
+  nav a { margin: 0 12px; font-size: 15px; }
+
+  .slider { height: 60vh; }
+  .caption h2 { font-size: 30px; }
+  .caption p { font-size: 16px; }
+
+  .masonry { column-count: 2; }
+
+  .products, .suits-grid, .villains-grid {
+    padding: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .testimonial { padding: 15px; }
+}
+
+/* ---------- MOBILE (480px - 767px) ---------- */
+@media (max-width: 767px) {
+
+  /* Header */
+  header {
+    padding: 12px 0;
+  }
+
+  header h2 {
+    font-size: 22px;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 4px 10px;
+    font-size: 14px;
+  }
+
+  /* Slider */
+  .slider { height: 50vh; }
+
+  .caption {
+    bottom: 20px;
+  }
+
+  .caption h2 { font-size: 22px; }
+  .caption p { font-size: 13px; }
+
+  /* Titles */
+  .section-title {
+    font-size: 26px;
+    margin: 40px 0 20px;
+  }
+
+  /* Cards */
+  .products, .suits-grid, .villains-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    padding: 10px 20px;
+  }
+
+  /* Masonry Gallery */
+  .masonry {
+    column-count: 1;
+    padding: 10px;
+  }
+
+  /* Timeline */
+  .timeline-wrap {
+    padding: 10px 20px !important;
+  }
+
+  .timeline-item {
+    padding: 15px;
+  }
+
+  /* Testimonials */
+  .testimonials {
+    grid-template-columns: 1fr;
+    padding: 10px 20px;
+  }
+
+  .testimonial { padding: 15px; }
+
+  /* Footer */
+  footer {
+    font-size: 14px;
+    padding: 25px;
+  }
+}
+
+/* ---------- SMALL MOBILE (Under 480px) ---------- */
+@media (max-width: 480px) {
+
+  nav a {
+    margin: 4px 6px;
+    font-size: 12px;
+  }
+
+  header h2 {
+    font-size: 20px;
+  }
+
+  .slider { height: 45vh; }
+
+  .caption h2 { font-size: 18px; }
+  .caption p { font-size: 12px; }
+
+  .products, .suits-grid, .villains-grid {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    padding: 10px;
+  }
+
+  .testimonial p { font-size: 14px; }
+}
+
+/* ---------- ULTRA SMALL PHONES (360px and below) ---------- */
+@media (max-width: 360px) {
+  nav a { font-size: 10px; }
+
+  .caption h2 { font-size: 16px; }
+  .caption p { font-size: 11px; }
+
+  .card, .suit-card, .villain-card {
+    padding: 12px;
+  }
+
+  footer { font-size: 12px; }
+}
